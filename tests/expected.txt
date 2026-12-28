@@ -1,0 +1,4 @@
+event hi
+waited 1 Box 2, 3, 4 Enum.KeyCode.E {1, 0}, {1, 0}
+full Luau: 3 😀
+later 2
